@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio - Événements</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h1>Mon Portfolio</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours Académique</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="stages.html">Stages & Expériences</a></li>
+                <li><a href="evenements.html" class="active">Événements</a></li>
+                <li class="dropdown">
+                    <a href="#">IIT</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="matiere.html">Matières & Projets</a></li>
+                        <li><a href="temoignage.html">Témoignage IIT</a></li>
+                    </ul>
+                </li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="hamburger">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main class="page-content">
+        <section class="events-gallery">
+            <h2 class="gallery-title">Événements & Manifestations</h2>
+            <p class="events-intro">
+                Participation à divers événements scientifiques, formations et manifestations culturelles qui ont enrichi mon parcours académique et professionnel.
+            </p>
+            
+            <div class="images-container">
+                <div class="event-image-card">
+                    <img src="../images/img1.jpg" alt="Conférence sur l'IA" class="event-img">
+                    <div class="image-overlay">
+                        <div class="image-title">Robotic Club 2025</div>
+                        <div class="image-description">Sfax, Décembre 2025</div>
+                    </div>
+                </div>
+                
+                <div class="event-image-card">
+                    <img src="../images/img2.jpg" alt="Hackathon National" class="event-img">
+                    <div class="image-overlay">
+                        <div class="image-title">Hackathon Code</div>
+                        <div class="image-description">Sfax, Novembre 2025</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Mon Portfolio. Tous droits réservés.</p>
+        <p>Projet de Programmation Web 1 - IIT</p>
+    </footer>
+
+    <script>
+        document.querySelector('.hamburger').addEventListener('click', function() {
+            document.querySelector('.nav-menu').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio - Passions</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h1>Mon Portfolio</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours Académique</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="stages.html">Stages & Expériences</a></li>
+                <li><a href="evenements.html">Événements</a></li>
+                <li class="dropdown">
+                    <a href="#">IIT</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="matiere.html">Matières & Projets</a></li>
+                        <li><a href="temoignage.html">Témoignage IIT</a></li>
+                    </ul>
+                </li>
+                <li><a href="passions.html" class="active">Passions</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="hamburger">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main class="page-content">
+        <section>
+            <h2>Mes Passions, Sports et Qualités</h2>
+            
+            <div class="passion-category">
+                <h3>Sports et Activités Physiques</h3>
+                <div class="passion-grid">
+                    <div class="passion-item">
+                        <div class="passion-icon">
+                            <i class="fas fa-futbol"></i>
+                        </div>
+                        <h4>Football</h4>
+                        <p>Joueur en club depuis 10 ans. Position: Milieu de terrain. Participation à plusieurs tournois régionaux.</p>
+                    </div>
+                    
+                    <div class="passion-item">
+                        <div class="passion-icon">
+                            <i class="fas fa-guitar"></i>
+                        </div>
+                        <h4>Musique</h4>
+                        <p>Pratique de la guitare depuis 5 ans. Écoute variée: jazz, rock classique, et musique électronique.</p>
+                    </div>
+                    
+                    <div class="passion-item">
+                        <div class="passion-icon">
+                            <i class="fas fa-film"></i>
+                        </div>
+                        <h4>Cinéma</h4>
+                        <p>Passionné par les films d'animation et les récits de science-fiction. J'aime explorer les univers fictifs et les histoires captivantes.</p>
+                    </div>
+
+                    <div class="passion-item">
+                        <div class="passion-icon">
+                            <i class="fas fa-film"></i>
+                        </div>
+                        <h4>Lecture</h4>
+                        <p>Passionné par les romans fantastiques et les récits de science-fiction. J'aime explorer les univers fictifs et les histoires captivantes.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>    
+    <footer>
+        <p>&copy; 2025 Mon Portfolio.</p>
+        <p>Projet de Programmation Web 1 - IIT</p>
+    </footer>
+
+    <script>
+        document.querySelector('.hamburger').addEventListener('click', function() {
+            document.querySelector('.nav-menu').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

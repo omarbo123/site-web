@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio - Quiz</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h1>Mon Portfolio</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours Académique</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="stages.html">Stages & Expériences</a></li>
+                <li><a href="evenements.html">Événements</a></li>
+                <li class="dropdown">
+                    <a href="#">IIT</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="matiere.html">Matières & Projets</a></li>
+                        <li><a href="temoignage.html">Témoignage IIT</a></li>
+                    </ul>
+                </li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html" class="active">Quiz</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="hamburger">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main class="page-content">
+        <div class="quiz-container">
+            <div class="quiz-header">
+                <h2><i class="fas fa-question-circle"></i> Quiz Informatique</h2>
+                <p>Testez vos connaissances en programmation et technologies web</p>
+                <div class="quiz-stats">
+                    <div class="stat-item">
+                        <div class="stat-value" id="current-question">1</div>
+                        <div class="stat-label">Question</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value" id="total-questions">10</div>
+                        <div class="stat-label">Total</div>
+                    </div>
+                    <div class="stat-item" style="display: none;">
+                        <div class="stat-value" id="score">0</div>
+                        <div class="stat-label">Score</div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="quiz-content">
+                <div class="question-card" id="question-container">
+                    <div class="question-number" id="question-number"></div>
+                    <div class="question-text" id="question-text"></div>
+                    <div class="options" id="options-container"></div>
+                </div>
+
+                <div class="quiz-actions">
+                    <button class="btn hidden" id="prev-btn">
+                        <i class="fas fa-arrow-left"></i> Précédent
+                    </button>
+                    <button class="btn" id="next-btn" disabled>
+                        Suivant <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button class="btn hidden" id="submit-btn">
+                        <i class="fas fa-check"></i> Soumettre
+                    </button>
+                </div>
+            </div>
+
+                <div class="results-container hidden" id="results-container">
+                <h2><i class="fas fa-trophy"></i> Résultats du Quiz</h2>
+                <div class="score-display" id="final-score">0/10</div>
+                <div class="score-message" id="score-message"></div>
+                <div class="correct-answers-list" id="correct-answers-list"></div>
+                <button class="btn" id="restart-btn">
+                    <i class="fas fa-redo"></i> Recommencer
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Mon Portfolio. Tous droits réservés.</p>
+        <p>Projet de Programmation Web 1 - IIT</p>
+    </footer>
+
+    <script src="../quiz.js"></script>
+    <script>
+        document.querySelector('.hamburger').addEventListener('click', function() {
+            document.querySelector('.nav-menu').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

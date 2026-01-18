@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio - Parcours Académique</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h1>Mon Portfolio</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="parcours.html"  class="active">Parcours Académique</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="stages.html">Stages & Expériences</a></li>
+                <li><a href="evenements.html">Événements</a></li>
+                <li class="dropdown">
+                    <a href="#">IIT</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="matiere.html">Matières & Projets</a></li>
+                        <li><a href="temoignage.html">Témoignage IIT</a></li>
+                    </ul>
+                </li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="hamburger">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main class="page-content">
+        <section>
+            <h2>Mon Parcours Académique</h2>
+            <div class="grid-container">
+                <div class="card">
+                    <h3>Baccalauréat Scientifique</h3>
+                    <p><strong>Lycée Cité Habib</strong> - 2022-2023</p>
+                    <p>Spécialité : Mathématiques</p>
+                </div>
+                
+                <div class="card">
+                    <h3>Cycle Préparatoire</h3>
+                    <p><strong>IIT</strong> - 2023-2025</p>
+                    <p>Mention : Assez Bien</p>
+                    <p>Spécialité : Math - Physique</p>
+                </div>
+        
+            </div>
+            
+            <div class="diplomas">
+                <div class="grid-container">
+                    <div class="card">
+                        <h4>Baccalauréat</h4>
+                        <img src="../images/bac.jpg" alt="Diplôme Baccalauréat" class="doc-img">
+                    </div>
+                    <div class="card">
+                        <h4>Cycle préparatoire - MP</h4>
+                        <img src="../images/prepa.jpg" alt="Diplôme Licence" class="doc-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Mon Portfolio. Tous droits réservés.</p>
+        <p>Projet de Programmation Web 1 - IIT</p>
+    </footer>
+
+    <script>
+        document.querySelector('.hamburger').addEventListener('click', function() {
+            document.querySelector('.nav-menu').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
